@@ -1,0 +1,10 @@
+# Compiled binaries
+tic_tac_toe
+tic_tac_toe.exe
+*.o
+*.out
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
